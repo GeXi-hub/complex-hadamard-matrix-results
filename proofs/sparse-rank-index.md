@@ -1,0 +1,6 @@
+# General sparse rigidity rank criterion (historical method, explicitly indexed)
+Let G be a finite abelian group, q_a=h_0 overline(w_a), each with zero nonzero-shift autocorrelation. Seek h=h_0(1+δ) with δ supported on A. For every t≠0,
+$$
+C_{q_a(1+\delta)}(t)=\sum_{u\in A}q_a(u)\overline{q_a(u-t)}\delta_u+\sum_{u\in A}q_a(u+t)\overline{q_a(u)}\overline{\delta_u}+\sum_{v,u\in A:v-u=t}q_a(v)\overline{q_a(u)}\delta_v\overline{\delta_u}.
+$$
+Lift the pair products to independent real and imaginary auxiliary coordinates, taking the opposite order by conjugation. Write the real system R_A=(L_A|Q_A) (modification and auxiliary columns), with 2|A| real modification coordinates. The projected kernel is the kernel of the map L_A modulo im Q_A; therefore its dimension is 2|A|−rank R_A+rank Q_A. If rank R_A−rank Q_A=2|A|, the only possible modification is δ=0. This is sufficient, not necessary and not an assumption of a finite alphabet. Restoring product consistency and modulus constraints can eliminate additional candidates. The source is the older MUB phase/sparse-rigidity notes, §4.2; the radius-six proof already contains the fixed-size version and a further forced-linear relation lemma. Standard rank reasoning is background, not a priority claim.

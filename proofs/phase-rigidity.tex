@@ -1,0 +1,137 @@
+\section{相位模型与自相关方程}
+设 $G$ 为阶 $d\ge2$ 的有限阿贝尔群，$F_G$ 为归一化 Fourier 矩阵。对 $h:G\to\T$，记 $B_h=D_hF_G$，其中 $D_h=\mathrm{diag}(h(x))$。固定 $r$ 个参考相位 $w_1,\ldots,w_r$，并假设 $h_0$ 与这些相位对应的基均互无偏。记
+\[
+q_a(x)=h_0(x)\overline{w_a(x)},\qquad
+v_{a,t}(x)=q_a(x+t)\overline{q_a(x)}.
+\]
+则 $\sum_xv_{a,t}(x)=0$ 对所有 $a$ 与 $0\ne t\in G$ 成立。
+选定 $x_0\in G$，将整体相位固定为 $\theta_{x_0}=0$。对实向量 $\theta=(\theta_x)_{x\ne x_0}\in\R^{d-1}$，令
+\[
+h_\theta(x)=h_0(x)e^{i\theta_x},\qquad
+R_{a,t}(\theta)=\sum_{x\in G}v_{a,t}(x)e^{i(\theta_{x+t}-\theta_x)}\quad(t\ne0).
+\]
+把全部 $R_{a,t}(\theta)$ 的实部和虚部并列，得到实映射 $R:\R^{d-1}\to\R^{2r(d-1)}$，其微分记为 $J=DR(0)$。注意 $R(0)=0$；$h_\theta$ 与所有参考基互无偏当且仅当 $R(\theta)=0$。
+
+\section{定量局部刚性的一般定理}
+\begin{theorem}[Jacobian 谱隙与定量刚性]\label{thm:quant}
+若 $J$ 满列秩，且最小奇异值为 $\sigma>0$，则对任意 $\theta\in\R^{d-1}$，有
+\begin{equation}\label{eq:lower}
+ \norm{R(\theta)}\ge\sigma\norm{\theta}-d\sqrt r\,\norm{\theta}^{2}.
+\end{equation}
+因此在 $0<\norm\theta<\sigma/(d\sqrt r)$ 时，不可能有 $R(\theta)=0$。若 $\norm\theta\le \sigma/(2d\sqrt r)$，则
+\[
+ \norm{R(\theta)}\ge\tfrac\sigma2\norm\theta.
+\]
+\end{theorem}
+\begin{proof}
+由 $|e^{iu}-1-iu|\le u^2/2$，逐个相关式有
+\[
+ \bigl|R_{a,t}(\theta)-(J\theta)_{a,t}\bigr|
+ \le \tfrac12\sum_{x\in G}(\theta_{x+t}-\theta_x)^2.
+\]
+先对 $t\ne0$ 求和，得到恒等式
+\[
+ \frac12\sum_{t\ne0}\sum_x(\theta_{x+t}-\theta_x)^2
+ =d\sum_x\theta_x^2-\Bigl(\sum_x\theta_x\Bigr)^2
+ \le d\norm\theta^2.
+\]
+对每个固定 $a$，余项向量的 $\ell^2$ 范数不超过其各分量绝对值之和，因此不超过 $d\norm\theta^2$。合并 $r$ 组并利用 $\norm{J\theta}\ge\sigma\norm\theta$，得到式\eqref{eq:lower}。其余结论由右端的正性及 $\sigma-d\sqrt r\,\norm\theta\ge\sigma/2$ 直接得到。
+\end{proof}
+
+\begin{corollary}[测量无偏性误差下界]\label{cor:measurement}
+定义
+\[
+ \mathcal E(\theta)=\sum_{a=1}^r\sum_{\chi,\psi\in\widehat G}
+ \left(\bigl|\langle B_{w_a,\chi},B_{h_\theta,\psi}\rangle\bigr|^2-\frac1d\right)^2.
+\]
+则
+\begin{equation}\label{eq:error}
+ \sqrt{\mathcal E(\theta)}=\frac{\norm{R(\theta)}}d
+ \ge\frac\sigma d\norm\theta-\sqrt r\,\norm\theta^2.
+\end{equation}
+\end{corollary}
+\begin{proof}
+对于 $q=h_\theta\overline{w_a}$，矩阵 $B_{w_a}^*B_{h_\theta}$ 的元素是 $q$ 的 Fourier 和除以 $d$；每个频率差出现 $d$ 次。Fourier 自相关恒等式与 Parseval 等式给出
+\[
+ \sum_{\chi,\psi}\left(\bigl|\langle B_{w_a,\chi},B_{h_\theta,\psi}\rangle\bigr|^2-\frac1d\right)^2
+ =\frac1{d^2}\sum_{t\ne0}|R_{a,t}(\theta)|^2.
+\]
+对 $a$ 求和并使用定理\ref{thm:quant}即得。
+\end{proof}
+
+\section{十二维的精确证书}
+取 $G=\Z_6\times\Z_2$，按 $(0,0),(0,1),\ldots,(5,1)$ 编号。令 $\zeta=e^{\pi i/3}$，参考相位为 $1,w_1,w_2$，其中 $w_a=\zeta^{E_a}$。相位指数表如下（首行 $E_0$ 恒为 $0$）：
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ &0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+E_1&0&2&5&2&2&4&5&0&0&0&5&4\\
+E_2&0&5&5&2&4&3&5&0&0&3&1&0\\
+E_3&0&3&5&5&2&3&3&3&2&5&5&3
+\end{array}
+\]
+从 $h_0=\zeta^{E_3}$ 出发，另取两个已知合法代表 $h_1,h_2$：
+\[
+\begin{aligned}
+h_1/h_0 &: \ (0,4,7,10)\mapsto(\zeta^2,\zeta^4,\zeta^2,\zeta^4),\\
+h_2/h_0 &: \ (2,3,5,11)\mapsto(\zeta^4,\zeta^4,\zeta^2,\zeta^2),
+\end{aligned}
+\]
+其余坐标乘数为 $1$。在相位参数 $\theta_{(0,0)}=0$ 下，各自构造全部三个参考基及 $11$ 个非零位移的相关 Jacobian $J_j$，大小均为 $66\times11$。
+
+由于各相位为六次单位根，$2\operatorname{Re}J_j/\sqrt3$ 和 $2\operatorname{Im}J_j$ 均为整数矩阵，记为 $A_R,A_I$。于是
+\[
+ M_j:=4J_j^{\mathsf T}J_j=3A_R^{\mathsf T}A_R+A_I^{\mathsf T}A_I\in\Z^{11\times11}.
+\]
+\begin{proposition}[三个补全点的显式孤立半径]\label{prop:12}
+对上述三个代表，均有
+\begin{equation}\label{eq:sigma}
+ M_j-16I_{11}\succ0\quad(j=0,1,2),\qquad\text{从而}\quad\sigma_{\min}(J_j)>2.
+\end{equation}
+在每个代表附近，只要 $0<\norm\theta<1/(6\sqrt3)$，改变对角相位后便不能同时保持与三个参考基互无偏。并且在 $\norm\theta\le1/(12\sqrt3)$ 内，
+\begin{equation}\label{eq:meas12}
+ \sqrt{\mathcal E(\theta)}\ge\frac1{12}\norm\theta.
+\end{equation}
+\end{proposition}
+\begin{proof}
+将整数矩阵 $M_j-16I_{11}$ 作精确有理数 $LDL^{\mathsf T}$ 分解。三个代表的全部 $11$ 个对角枢轴均严格为正，因而式\eqref{eq:sigma}成立。所附 \texttt{verify\_exact.py} 以六次单位根在 $\Z[\zeta]$ 中的整数坐标构造 $M_j$，并验证三组原始零自相关条件。\par
+随后以精确有理数分解得到全部枢轴；矩阵及枢轴保存于 \texttt{exact\_certificate.json}。该证明的数值部分仅用于展示，正定性结论使用精确整数/有理数运算。取 $d=12,r=3,\sigma>2$，代入定理\ref{thm:quant}，得到 $\sigma/(d\sqrt r)>1/(6\sqrt3)$；再由推论\ref{cor:measurement} 得
+\[
+\sqrt{\mathcal E(\theta)}\ge\left(\frac16-\sqrt3\norm\theta\right)\norm\theta
+\ge\frac1{12}\norm\theta
+\]
+（当 $\norm\theta\le1/(12\sqrt3)$）。
+\end{proof}
+\begin{remark}
+半径采用规范化后的十一维相位角的欧氏范数，量纲为弧度。它证明的是固定 $F_6\otimes F_2$、固定四个参考基的\emph{对角相位模型}局部唯一性，不是任意 $U(12)$ 第五基的孤立性。上述估计为可以复核的充分半径，未声称最优。
+\end{remark}
+
+\section{互无偏 Fourier 相位的稀疏分离}
+\begin{theorem}[相位 Hamming 距离及等号条件]\label{thm:gap}
+设 $f,g:G\to\T$ 对应的 $B_f,B_g$ 两两无偏，并记 $t=|\{x:f(x)\ne g(x)\}|$。则
+\begin{equation}\label{eq:gap}
+ t\ge\left\lceil\frac{d-\sqrt d}{2}\right\rceil.
+\end{equation}
+若达到未取整的等号 $t=(d-\sqrt d)/2$，则 $d=4u^2$（$u$ 为正整数），且 $q=f\overline g$ 在某集合 $D\subseteq G$ 上取 $-1$，在其余位置取 $1$；集合 $D$ 为参数
+\begin{equation}\label{eq:menon}
+ (v,k,\lambda)=(4u^2,2u^2-u,u^2-u)
+\end{equation}
+的阿贝尔群差集。反过来，具有式\eqref{eq:menon}参数的差集给出这一等号构造。
+\end{theorem}
+\begin{proof}
+由于 $q$ 是 CAZAC，零频 Fourier 系数满足 $|\sum_x q(x)|=\sqrt d$。在 $G\setminus D$ 上 $q=1$，故
+\[
+ d-\sqrt d\le \left|d-\sum_xq(x)\right|
+ \le\sum_{x\in D}|1-q(x)|\le2t,
+\]
+得到式\eqref{eq:gap}。若两端取等，必须有 $q(x)=-1$（$x\in D$）且 $d-2t=\sqrt d$，故 $\sqrt d$ 为整数。写 $d=s^2$，非零位移 $h$ 的相关恒等式为
+\[
+0=\sum_xq(x+h)q(x)=d-4t+4|D\cap(D-h)|.
+\]
+于是交集大小恒为 $\lambda=t-d/4=(s^2-2s)/4$。由其整数性，$s$ 必须为偶数，写 $s=2u$，即得式\eqref{eq:menon}。逆向将差集代入上述相关式即得。
+\end{proof}
+\begin{corollary}[十二维四坐标替换不能作为第六基]
+在上述十二维 Fourier 相位模型中，任意两组互无偏相位基的相位表示至少在 $5$ 个坐标上不同。因而第 $3$ 节中的四种恰改动 $4$ 坐标的合法第五基替换\emph{都不可能同时与原第五基互无偏}，不能通过直接添加这四个替换基而形成第六基。
+\end{corollary}
+\begin{remark}
+本节的零自相关和差集联系属于已有完美序列理论的范畴，不将其作为全新的基础事实。结论只排除了给定 Fourier 相位模型中的近距离扩充，不排除改变大于四个相位、也不排除其他矩阵形式的扩充。
+\end{remark}

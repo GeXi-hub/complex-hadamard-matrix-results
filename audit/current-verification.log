@@ -1,0 +1,17 @@
+Current package rerun (2026-12-24); candidate and finite certs only
+36 distinct normalized rays, all Fourier correlations zero
+3 and only 3 orthonormal 12-cliques; all strongly unextendible
+216 phase distance counts: [(0, 1), (4, 4), (6, 6), (7, 8), (8, 20), (9, 16), (10, 72), (11, 40), (12, 49)]
+(0, 1, 2) rays 36 bases 3 all strong unextendible True
+(0, 1, 3) rays 36 bases 7 all strong unextendible True
+(0, 2, 3) rays 36 bases 7 all strong unextendible True
+(1, 2, 3) rays 36 bases 3 all strong unextendible True
+seed 0: verified M-16I positive definite; last pivot=416407817028800/13169501706313
+seed 1: verified M-16I positive definite; last pivot=17117115725080/215229456587
+seed 2: verified M-16I positive definite; last pivot=9683902721600/849833210311
+Uniform consequence: sigma_min(J)>2, ||R(theta)||_2 >= 2||theta||_2 -12sqrt(3)||theta||_2^2.
+Rigidity radius ||theta||_2 < 1/(6sqrt(3)).
+wrote verification/phase-rigidity/exact_certificate.json
+vertices, edges, triangles, four-cliques, five-cliques: [162, 2592, 6264, 3888, 0]
+PASS {'only_original': 808, 'additional_legal_solutions_supports': 116, 'linear_zero_including_projection_zero': 764, 'linear_one_dimensional': 113, 'groebner_zero': 44, 'small_exceptional_finite': 3} total 924 all_phase_candidates=11
+normalized mu6=2754 total=16524; normalized mu3=162 total=486; sign supports=26

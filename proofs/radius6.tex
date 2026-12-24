@@ -1,0 +1,254 @@
+\section{问题与固定相位数据}
+
+令 $G=\Z_6\times\Z_2$，元素按
+\[
+(0,0),(0,1),(1,0),(1,1),\ldots,(5,0),(5,1)
+\]
+编号为 $0,1,\ldots,11$。记 $\zeta=e^{\pi i/3}$，$F_G=F_6\otimes F_2$ 为归一化 Fourier 矩阵。对 $w:G\to\T$，设
+\[
+B_w=D_wF_G,\qquad D_w=\operatorname{diag}(w(u):u\in G).
+\]
+原有十二维构造给出了坐标基 $E$ 和四个相位基 $B_{w_0},\ldots,B_{w_3}$，其中 $w_a(u)=\zeta^{e_a(u)}$，指数如下：
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ &0&1&2&3&4&5&6&7&8&9&10&11\\\hline
+ e_0&0&0&0&0&0&0&0&0&0&0&0&0\\
+ e_1&0&2&5&2&2&4&5&0&0&0&5&4\\
+ e_2&0&5&5&2&4&3&5&0&0&3&1&0\\
+ e_3&0&3&5&5&2&3&3&3&2&5&5&3
+\end{array}
+\]
+这五组基两两互无偏；可按相位表直接核验，原始构造见\cite{CardenesTindall,PriorNotes}。\par
+本文固定 $E,B_{w_0},B_{w_1},B_{w_2}$，仅对第五基 $B_{w_3}$ 作对角相位修改：
+\[
+h=w_3\lambda,\qquad |\lambda(u)|=1,\qquad
+ d_H(h,w_3)=\#\{u:\lambda(u)\ne1\}.
+\]
+问题是分类 $d_H(h,w_3)\le6$ 且 $B_h$ 仍与四个参考基互无偏的全部相位函数。这里的 Hamming 距离依赖于固定相位规范；它不是任意酉基变换下的不变量。
+
+\section{主定理}
+
+令以下四个四元支撑及相位乘数由下表确定。在未列出的坐标上令 $\lambda_j=1$。
+\begin{center}
+\begin{tabular}{c p{49mm} p{65mm}}
+\toprule
+$j$ & 修改位置 $A_j$ & 对应乘数（按 $A_j$ 的顺序）\\\midrule
+1 & $(0,4,7,10)$ & $(\zeta^2,\zeta^4,\zeta^2,\zeta^4)$\\
+2 & $(1,5,6,11)$ & $(\zeta^4,\zeta^2,\zeta^4,\zeta^2)$\\
+3 & $(2,3,5,11)$ & $(\zeta^4,\zeta^4,\zeta^2,\zeta^2)$\\
+4 & $(4,8,9,10)$ & $(\zeta^4,\zeta^2,\zeta^2,\zeta^4)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+记 $\mathcal H$ 为 $G$ 的三个指数二子群的所有陪集组成的集合，故 $|\mathcal H|=6$。对 $A\in\mathcal H$ 定义
+\[
+\eta_A(u)=1-2\mathbf1_A(u).
+\]
+
+\begin{theorem}[半径六的完整相位分类]\label{thm:main}
+若 $h:G\to\T$ 满足 $d_H(h,w_3)\le6$，则 $B_h$ 与 $E,B_{w_0},B_{w_1},B_{w_2}$ 均互无偏，当且仅当
+\begin{equation}\label{eq:all-solutions}
+\boxed{\quad h=w_3,\qquad h=w_3\lambda_j\ (1\le j\le4),\qquad
+ h=w_3\eta_A\ (A\in\mathcal H).\quad}
+\end{equation}
+式\eqref{eq:all-solutions}给出恰好 $11$ 个相位函数。其中六个 $w_3\eta_A$ 与 $w_3$ 只相差整体相位乘以群特征标，因而给出同一无序射线基；四个 $w_3\lambda_j$ 分为两对等价基。因此半径六内一共只有三个不同的第五基。
+\end{theorem}
+
+\begin{remark}
+该定理分类的是替换第五基，而不是在原有五组基之上加入第六基。它不排除在距离大于六的相位函数中存在其他候选，也不排除 Fourier 对角相位模型以外的基。
+\end{remark}
+
+\section{周期自相关及二次提升}
+
+对 $q:G\to\mathbb C$ 定义
+\[
+\CA_q(t)=\sum_{u\in G}q(u+t)\overline{q(u)}.
+\]
+令 $q_a=w_3\overline{w_a}$，$a=0,1,2$。由 Fourier 自相关恒等式，$B_{w_3\lambda}$ 与所有三个 $B_{w_a}$ 无偏，当且仅当
+\begin{equation}\label{eq:correl}
+\CA_{q_a\lambda}(t)=0\qquad(a=0,1,2,\ t\in G\setminus\{0\}).
+\end{equation}
+原相位满足 $\CA_{q_a}(t)=0$。设 $A\subseteq G$，$|A|=6$，并写 $\lambda=1+\delta$，其中 $\delta(u)=0$ 在 $A$ 外。
+
+\begin{lemma}[二次展开]\label{lem:lift}
+对每个 $a$ 及非零 $t$，条件\eqref{eq:correl}等价于
+\begin{align}
+0={}&\sum_{u\in A}q_a(u)\overline{q_a(u-t)}\,\delta(u)
++\sum_{u\in A}q_a(u+t)\overline{q_a(u)}\,\overline{\delta(u)}\notag\\
+&+\sum_{\substack{u,v\in A\\v-u=t}}
+q_a(v)\overline{q_a(u)}\,\delta(v)\overline{\delta(u)}.
+\label{eq:quadratic}
+\end{align}
+\end{lemma}
+\begin{proof}
+将 $\lambda(v)\overline{\lambda(u)}=(1+\delta(v))(1+\overline{\delta(u)})$ 代入周期相关，展开并消去原相关的常数项即可。
+\end{proof}
+
+设 $\delta(u)=a_u+i\sqrt3\,b_u$，其中 $a_u,b_u\in\mathbb R$。任取 $u<v\in A$，引入辅助量
+\[
+ z_{uv}=\delta(v)\overline{\delta(u)}
+ =a_va_u+3b_vb_u+i\sqrt3\,(b_va_u-a_vb_u).
+\]
+暂把 $z_{uv}$ 的实部和虚部作为独立变量。由于 $q_a$ 为六次单位根值函数，把式\eqref{eq:quadratic}的实、虚部分离并整体乘二，得到一个有理整数线性系统
+\begin{equation}\label{eq:RA}
+R_A\begin{pmatrix}a_u,b_u\ (u\in A)\\ \operatorname{Re}z_{uv},\operatorname{Im}z_{uv}/\sqrt3\ (u<v)\end{pmatrix}=0,
+\qquad R_A\in\Z^{66\times42}.
+\end{equation}
+将 $\ker_{\mathbb R}R_A$ 投影到前十二个修改变量，记投影空间为 $V_A$、维数为 $d_A$。有
+\begin{equation}\label{eq:dimproj}
+ d_A=12-\rk_{\Q}R_A+\rk_{\Q}(R_A)_{\rm aux}.
+\end{equation}
+式\eqref{eq:dimproj}可由列空间的商维数直接得到。凡真实满足\eqref{eq:correl}的修改 $\delta$，其十二维实坐标向量都属于 $V_A$。提升系统的辅助变量本身不被假定满足乘积一致性；下一节把该关系重新代回。
+
+\section{一次项消元与单位圆限制}
+
+取 $V_A$ 的一个 $\Q$-基，记实参数 $\xi=(\xi_1,\ldots,\xi_{d_A})$。于是每个 $a_u,b_u$ 都是 $\xi$ 的有理线性形式。将这些表达式及真正的乘积 $z_{uv}=\delta(v)\overline{\delta(u)}$ 代入式\eqref{eq:RA}，再附上
+\begin{equation}\label{eq:circle}
+|1+\delta(u)|^2=1
+\quad\Longleftrightarrow\quad
+2a_u+a_u^2+3b_u^2=0\qquad(u\in A),
+\end{equation}
+得到 $72$ 个次数不超过二的实多项式方程，系数全在 $\Q$ 内。令
+\[
+\mathcal M_{d_A}=\{\xi_1,\ldots,\xi_{d_A}\}
+\cup\{\xi_i\xi_j:1\le i\le j\le d_A\},
+\]
+并把方程在这一单项式基下的系数矩阵记为
+\[
+D_A=(L_A\mid Q_A),\qquad
+D_A\in\Q^{72\times (d_A+\binom{d_A+1}{2})}.
+\]
+其中 $Q_A$ 为全部二次单项式所对应的列。
+
+\begin{lemma}[强迫线性关系]\label{lem:linear}
+记
+\begin{equation}\label{eq:forcing}
+ f_A=\rk_{\Q}D_A-\rk_{\Q}Q_A.
+\end{equation}
+则每个真实补全的参数 $\xi$ 都满足 $f_A$ 条线性独立的齐次线性关系。若 $f_A=d_A$，则 $\delta=0$。若 $f_A=d_A-1$，所有候选都在一条有理参数直线上，且除零解外至多再有一个满足单位圆约束的实点。
+\end{lemma}
+\begin{proof}
+以 $W$ 表示 $D_A$ 的行空间，投影到二次列所形成的像具有维数 $\rk Q_A$，因此 $W$ 中纯一次系数向量的子空间维数等于 $\rk D_A-\rk Q_A=f_A$。它们给出 $f_A$ 条线性关系。若剩余维数为一，写 $\xi=t v$；每个非零坐标的单位圆方程成为
+\[
+t\left(2\alpha_u+t(\alpha_u^2+3\beta_u^2)\right)=0,
+\]
+其中 $\delta(u)=t(\alpha_u+i\sqrt3\beta_u)$。任意非零坐标至多给出一个非零实数 $t$，故结论成立。
+\end{proof}
+
+\section{全支撑的精确分类证书}
+
+本节所述计算全部使用有理数行消元及 $\Q$ 上的 Gröbner 基，不采用浮点阈值。先从全部六点集合计算 $d_A$ 与 $f_A$，得到表\ref{tab:rank}。
+\begin{table}[htbp]
+\centering\small
+\caption{六点支撑按投影维数 $d_A$ 和强迫线性关系数 $f_A$ 的分布}\label{tab:rank}
+\begin{tabular}{r r r r r}
+\toprule
+$d_A$ & 支撑数 & $f_A=d_A$ & $f_A=d_A-1$ & $f_A\le d_A-2$\\\midrule
+0 & 1 & 1 & 0 & 0\\
+1 & 38 & 33 & 5 & 0\\
+2 & 138 & 117 & 20 & 1\\
+3 & 176 & 156 & 20 & 0\\
+4 & 123 & 111 & 12 & 0\\
+5 & 203 & 167 & 36 & 0\\
+6 & 112 & 99 & 12 & 1\\
+7 & 89 & 80 & 8 & 1\\
+8 & 36 & 0 & 0 & 36\\
+9 & 8 & 0 & 0 & 8\\\midrule
+总计 & \textbf{924} & \textbf{764} & \textbf{113} & \textbf{47}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+对第一类的 $764$ 个支撑，引理\ref{lem:linear}已直接排除非零修改。对第二类的 $113$ 个支撑，先求有理参数直线，再应用式\eqref{eq:circle}：每条直线都恰有一个非零单位圆候选。将其代回全部 $33$ 个复自相关方程后，均得到表中的已知四点修改或者一个指数二陪集换号。
+
+余下 $47$ 个支撑继续在所有纯线性关系所确定的子空间内代回完整二次方程。结果如下。
+\begin{center}
+\begin{tabular}{p{65mm}r p{45mm}}
+\toprule
+剩余支撑类别 & 数量 & 精确代数结论\\\midrule
+$d_A=8$ 的六点支撑 & 36 & Gröbner 基仅有零解\\
+$d_A=9$ 的六点支撑 & 8 & Gröbner 基仅有零解\\
+$d_A=2,6,7$ 的三个例外 & 3 & 有限解；全为已知修改\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三个例外及其消元后的 Gröbner 基（各行采用各自有理线性基的坐标 $z_i$）列在表\ref{tab:exceptions}。这些多项式对 $\Q$ 的理想生成元可以逐项代回验证。
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{三个有限残余系统}\label{tab:exceptions}
+\begin{tabular}{p{38mm}p{105mm}}
+\toprule
+支撑 $A$ & 消元后的方程及非零合法解对应的实际修改位置\\\midrule
+$\{0,2,4,6,8,10\}$ & $z_1^2+2z_1=0,\ z_0-z_1=0$。唯一非零解给出该指数二陪集整体换号。\\[4pt]
+$\{0,4,7,8,9,10\}$ & $2z_0^2+z_0=0,\ 2z_0z_2+z_2=0,\ 2z_2^2-z_2=0,\ z_1+3z_2=0$。两个非零解分别修改 $\{0,4,7,10\}$ 与 $\{4,8,9,10\}$。\\[4pt]
+$\{1,2,3,5,6,11\}$ & $z_2^2+\frac12z_2=0,\ z_2z_3+\frac32z_2=0,\ z_3^2+\frac32z_3=0,\ z_0+z_2-\frac13z_3=0,\ z_1-z_2=0$。两个非零解分别修改 $\{1,5,6,11\}$ 与 $\{2,3,5,11\}$。\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+由此，全部 $924$ 种支撑中，$808$ 种只有原解；其余 $116$ 种仅包含已知的非零合法修改。最后一数目也可直接从支持包含关系核对：$108$ 种六点支撑恰含一个已知四点修改、$2$ 种恰含两个，另有 $6$ 个指数二陪集支撑。
+
+\begin{proof}[定理\ref{thm:main}的证明]
+任取 $d_H(h,w_3)\le6$，选取一个包含全部实际修改坐标的六元集合 $A$。由引理\ref{lem:lift}和引理\ref{lem:linear}，相位修改参数必须落在相应的代数方程组中。\par
+表\ref{tab:rank}和后续消元证书已穷尽全部 $924$ 个方程组，因而只能有 $\lambda=1$、四个 $\lambda_j$ 或六个陪集函数 $\eta_A$。
+
+反过来，将这些候选代入式\eqref{eq:correl}，在 $\Q(\sqrt{-3})$ 中逐位移计算，得到全部非零位移相关均为零。若 $A$ 是指数二子群陪集，其换号函数 $\eta_A$ 是整体负号乘一个二值群特征标，故与 $B_{w_3}$ 表示相同的无序射线基。已知四点修改分成两对列置换相位等价类，故不同第五基一共三个。证毕。
+\end{proof}
+
+\section{陪集换号、基等价与支持计数}
+
+所有指数二子群及其陪集可以直接列出。若将 $G$ 的元素 $(x,y)$ 按 $2x+y$ 编号，六个陪集分别为
+\[
+\begin{aligned}
+ H_{y=0}&=\{0,2,4,6,8,10\}, &H_{y=1}&=\{1,3,5,7,9,11\},\\
+ H_{x\equiv0(2)}&=\{0,1,4,5,8,9\}, &H_{x\equiv1(2)}&=\{2,3,6,7,10,11\},\\
+ H_{x+y\equiv0(2)}&=\{0,3,4,7,8,11\}, &H_{x+y\equiv1(2)}&=\{1,2,5,6,9,10\}.
+\end{aligned}
+\]
+对每一个 $A$，存在实值群特征标 $\chi_A:G\to\{\pm1\}$ 使 $\eta_A=\pm\chi_A$。由于群特征标乘以 $F_G$ 只会对 Fourier 列作置换，因此六种换号均不给出新的射线基。
+
+对四种四点修改也可以在指数表中直接核验其基等价关系。记 $h_j=w_3\lambda_j$，则
+\[
+\frac{h_1(x,y)}{h_2(x,y)}=\zeta^{2+4x},\qquad
+\frac{h_3(x,y)}{h_4(x,y)}=\zeta^{4x}.
+\]
+它们都是常数乘群特征标，因此 $B_{h_1}$ 与 $B_{h_2}$ 相同，$B_{h_3}$ 与 $B_{h_4}$ 相同。相反，$h_1/h_3$、$h_j/w_3$ 均不是常数乘特征标，所以恰好有三个不同射线基。
+
+下面再从纯粹组合计数验证 116 个具有非零合法修改的六点支撑。固定一个四点集 $A_j$，包含它的六元集合有 $\binom82=28$ 个，所以四个修改合计有 $112$ 次包含关系。只有两组四点支撑的并仍有六个元素，分别为
+\[
+A_1\cup A_4=\{0,4,7,8,9,10\},\qquad
+A_2\cup A_3=\{1,2,3,5,6,11\}.
+\]
+因此恰含一个已知四点支撑的六元集合有 $112-2\cdot2=108$ 个，另有两种恰含两个。六个指数二陪集均不包含这四个四点集。故具有非零合法修改的六元集合恰有
+\[
+108+2+6=116,
+\]
+其余 $924-116=808$ 种只能保持原相位。这与计算证书独立核对一致。
+
+\section{精确计算过程与独立复算}
+
+为避免把数值试探误认为证明，本节列出实际的消元对象和有限穷尽过程。每个六元支撑 $A$ 的计算依次执行如下步骤。
+\begin{enumerate}
+\item 按式\eqref{eq:quadratic}建立 $R_A\in\Z^{66\times42}$，使用 $\Q$ 上的行消元计算 $\rk R_A$ 及辅助列秩，再由式\eqref{eq:dimproj}求 $d_A$。
+\item 计算 $\ker R_A$ 在修改坐标上的投影，取有理基，进而得到 $D_A$。所有二次项都由真实乘积 $\delta(v)\overline{\delta(u)}$ 展开，没有保留独立的辅助变量。
+\item 用式\eqref{eq:forcing}得到强迫线性关系。若 $f_A=d_A$，立即判定只有零解；若 $f_A=d_A-1$，在唯一剩余直线上使用式\eqref{eq:circle}求非零候选并逐项代回全部原始自相关。
+\item 若 $d_A-f_A\ge2$，先消去已知线性关系，再在剩余变量上计算完整二次理想的 Gröbner 基。对零理想情形，基化为全部剩余变量；对三个有限理想，逐根复核修改后的单位模与全部自相关。
+\end{enumerate}
+
+需要使用 Gröbner 消元的 $47$ 种支撑中，有 $44$ 种最终只有零解。这 $44$ 种的投影维数分布为 $d_A=8$ 的 $36$ 种及 $d_A=9$ 的 $8$ 种。最后八个高维核支撑分别是
+\[
+\begin{gathered}
+\{0,1,2,5,8,10\},\ \{0,1,3,4,9,11\},\ \{0,2,4,5,6,9\},\ \{0,3,6,8,10,11\},\\
+\{1,2,7,9,10,11\},\ \{1,3,4,5,7,8\},\ \{2,4,6,7,8,11\},\ \{3,5,6,7,9,10\}.
+\end{gathered}
+\]
+它们初始投影核为九维，但先作二次单项式线性消元后，分别只剩六维或七维参数。直接在这些剩余变量上构造的完整理想均有 Gröbner 基 $\{z_1,\ldots,z_r\}$，其中 $r$ 为剩余变量数。因此这里的零解结论在复数域上也成立，不仅是实数域中的数值观察。
+
+配套证书按六元支撑的字典序列出了 $d_A$、$f_A$、消元类型及所有非零合法修改。核验程序逐项比较两种独立生成的结果：一是由消元得到的相位修改，二是本节开头给出的四种四点支撑与六个陪集支撑的组合包含关系；两者对全部 $924$ 种支撑一致。程序还对每个合法相位使用 $\Q(\sqrt{-3})$ 的精确算术重算 $33$ 个复自相关。
+
+\section{计算证书与适用范围}
+
+可复算文件包含：全部 $924$ 个支撑的 $\Q$-秩与投影维数；完整自相关与单位圆方程的二次单项式矩阵；$113$ 个一维残余系统的精确非零根及原始相关检查；三个特殊有限理想的有理 Gröbner 基及全部根；$44$ 个剩余高维系统的零理想证书；以及总校验程序。完整证明的有限计算部分不以小数近似决定零性。
+
+该定理仅解决固定 $G=\Z_6\times\Z_2$、固定四个参考基、第五基的 Fourier 对角相位替换、距离至多六的情形。允许修改七个或更多坐标时，本文没有得到全局结论；关于一般十二维第六组互无偏基是否存在，本稿不作断言。复 Hadamard 矩阵的 switching/trade 理论与本题有相关背景\cite{Switching2026}，但整矩阵的 trade 下界不能直接替代这里对同时满足多个参考基的行相位限制的分类。是否已有与定理\ref{thm:main}等价的文献结果仍需投稿前专门查新。

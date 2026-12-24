@@ -1,0 +1,24 @@
+id,2026-12-24_status,scope,comparators
+CHM-001,input_known_specific_classification_candidate,5 MUB construction known; exact specified quartet classification unmatched,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-002,input_known_specific_classification_candidate,5 MUB construction known; exact specified quartet classification unmatched,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-003,input_known_specific_classification_candidate,5 MUB construction known; exact specified quartet classification unmatched,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-004,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-005,method_known_exact_estimate_candidate,general Jacobian method known; precise bound not matched,https://arxiv.org/abs/2610.12180
+CHM-006,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-007,background,Fourier/difference-set relationship standard,Belovs–Smotrovs 2008
+CHM-008,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-009,conditional_model_no_direct_match,specific 81D criterion/conditional restriction not matched; no global existence,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-010,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-011,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-012,method_known_specific_inputs_checked,ER/GER general deformation known; explicit A/B inputs checked,https://arxiv.org/abs/1210.7673; https://arxiv.org/abs/1506.08283; https://arxiv.org/abs/2609.40311
+CHM-013,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-014,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-015,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-016,no_direct_match_bounded,specific model claim not directly matched; no global claim,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180
+CHM-017,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-018,method_known_specific_inputs_checked,ER/GER general deformation known; explicit A/B inputs checked,https://arxiv.org/abs/1210.7673; https://arxiv.org/abs/1506.08283; https://arxiv.org/abs/2609.40311
+CHM-019,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-020,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-021,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-022,conditional_identity_no_priority_claim,"structural formula or standard derivation, no standalone novelty asserted",https://arxiv.org/abs/2610.12180; https://arxiv.org/abs/1506.08283
+CHM-023,conditional_model_no_direct_match,specific 81D criterion/conditional restriction not matched; no global existence,https://arxiv.org/abs/2609.40311; https://arxiv.org/abs/2610.12180

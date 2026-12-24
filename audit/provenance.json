@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "inputs": [
+    {
+      "name": "MUB_12\u7ef4\u8bba\u6587\u5ba1\u6821\u7248_\u6e90\u7801\u4e0e\u7cbe\u786e\u8bc1\u4e66_2026-11-08.zip",
+      "sha256": "01cb5d52df728738be9a9a975e1cafde5e7d5e50a35dca65f8dcbe676ec2453a"
+    },
+    {
+      "name": "MUB_12D_radius6_complete_bundle.zip",
+      "sha256": "67d684c8875eaaa2dc5701be769b30a0abd816a044ec85997df4b00883627159"
+    },
+    {
+      "name": "mub_phase_rigidity_note_bundle.zip",
+      "sha256": "e791483420b7e69ee4360d29f3e9cc2d3815b27b27b36da03dfc74af1bc8081a"
+    },
+    {
+      "name": "MUB_\u590dHadamard\u76f8\u4f4d\u8865\u5168\u4e0e\u7a00\u758f\u521a\u6027_\u8bba\u6587\u6574\u7406\u7a3f(3).pdf",
+      "sha256": "865a91732e3962f5c96f8fe6038dc920df51770b42fc14516890ac6e2b73e073"
+    },
+    {
+      "name": "solMUB_\u76f8\u4f4d\u6784\u9020\u5206\u7c7b\u4e0e\u6269\u5145\u6761\u4ef6_\u8bba\u6587\u6574\u7406\u7a3f(3).pdf",
+      "sha256": "29bd77d34a2a1bb04399996132c06ed5a0f15fe0d72ddd96362539f6037b571b"
+    }
+  ],
+  "note": "Proof notes and verification files are extracted from source research materials; full manuscripts and PDFs not distributed.",
+  "revision": "0.1.2",
+  "recovered_source_hashes": {
+    "mub.txt": "54bbf7cad2a1e8e62fd896a8e7b55d5f78759b8b36eb7be234ff028a898d276c",
+    "sol.txt": "ba3de7b0386d432c3db730fac6c2387389127ff3f38f28d660e90e935416494c"
+  },
+  "audit": "coverage-round2-2026-12-24.md"
+}

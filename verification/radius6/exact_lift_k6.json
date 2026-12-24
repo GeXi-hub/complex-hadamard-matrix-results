@@ -1,0 +1,12763 @@
+{
+  "count": 924,
+  "counts": {
+    "0": 1,
+    "1": 38,
+    "2": 138,
+    "3": 176,
+    "4": 123,
+    "5": 203,
+    "6": 112,
+    "7": 89,
+    "8": 36,
+    "9": 8
+  },
+  "examples": {
+    "1": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        6,
+        9
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        7,
+        9
+      ]
+    ],
+    "5": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    ],
+    "8": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        7,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        8,
+        11
+      ]
+    ],
+    "3": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        8,
+        11
+      ]
+    ],
+    "4": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        9,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        10,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        8,
+        11
+      ]
+    ],
+    "6": [
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        9,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        7,
+        11
+      ]
+    ],
+    "7": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        9,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        6,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        6,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        9,
+        10
+      ]
+    ],
+    "2": [
+      [
+        0,
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        7,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        7,
+        9,
+        11
+      ]
+    ],
+    "9": [
+      [
+        0,
+        1,
+        2,
+        5,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        5,
+        6,
+        9
+      ],
+      [
+        0,
+        3,
+        6,
+        8,
+        10,
+        11
+      ],
+      [
+        1,
+        2,
+        7,
+        9,
+        10,
+        11
+      ],
+      [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      [
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ]
+    ],
+    "0": [
+      [
+        0,
+        2,
+        5,
+        6,
+        8,
+        11
+      ]
+    ]
+  },
+  "individual_records": [
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        10
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 29,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 25,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        10
+      ],
+      "full_rank": 26,
+      "auxiliary_rank": 19,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 24,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 0
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 25,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        0,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 19,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        0,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        0,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        0,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 29,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 25,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        2,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 25,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        3,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        3,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 26,
+      "auxiliary_rank": 19,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        1,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        1,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        1,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        1,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        1,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 29,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 25,
+      "auxiliary_rank": 14,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 28,
+      "auxiliary_rank": 20,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        2,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        2,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        2,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 31,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        3,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 30,
+      "projected_kernel_dim": 9
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 28,
+      "projected_kernel_dim": 7
+    },
+    {
+      "support": [
+        3,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        3,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        3,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 29,
+      "projected_kernel_dim": 8
+    },
+    {
+      "support": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 22,
+      "projected_kernel_dim": 1
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 27,
+      "projected_kernel_dim": 6
+    },
+    {
+      "support": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 24,
+      "projected_kernel_dim": 3
+    },
+    {
+      "support": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 25,
+      "projected_kernel_dim": 4
+    },
+    {
+      "support": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 23,
+      "projected_kernel_dim": 2
+    },
+    {
+      "support": [
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 33,
+      "auxiliary_rank": 26,
+      "projected_kernel_dim": 5
+    },
+    {
+      "support": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_rank": 32,
+      "auxiliary_rank": 21,
+      "projected_kernel_dim": 1
+    }
+  ]
+}

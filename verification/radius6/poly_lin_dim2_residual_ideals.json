@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "finite": 1
+  },
+  "records": [
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "remaining": 2,
+      "type": "finite",
+      "basis": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "groebner": [
+        "z1**2 + 2*z1",
+        "z0 - z1"
+      ]
+    }
+  ]
+}

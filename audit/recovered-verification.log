@@ -1,0 +1,5 @@
+CHM-014: all 298 exact PSD checks passed
+CHM-016: joint Jacobian full column rank 33 over Q (mod 1009 certificate)
+CHM-015: 216 vertices, 432 edges; eight components isomorphic to Pappus line graph
+CHM-018: two exact MUB cores and six common ER pairs verified
+CHM-017: exact unit-circle gcd and excluded root norm checks passed

@@ -1,0 +1,5 @@
+FULL verified 200
+FULL verified 400
+FULL verified 600
+FULL verified 800
+PASS {'only_original': 808, 'additional_legal_solutions_supports': 116, 'linear_zero_including_projection_zero': 764, 'linear_one_dimensional': 113, 'groebner_zero': 44, 'small_exceptional_finite': 3} total 924 all_phase_candidates=11

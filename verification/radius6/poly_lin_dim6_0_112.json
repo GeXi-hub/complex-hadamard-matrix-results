@@ -1,0 +1,1465 @@
+{
+  "counts": {
+    "6": 99,
+    "5": 12,
+    "3": 1
+  },
+  "records": [
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        9
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        5,
+        9,
+        11
+      ],
+      "poly_rank": 18,
+      "quad_rank": 12,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      "poly_rank": 25,
+      "quad_rank": 19,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        7,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        6,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        6,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        7,
+        9,
+        10
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        6,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        10
+      ],
+      "poly_rank": 19,
+      "quad_rank": 13,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        9,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        10,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "poly_rank": 25,
+      "quad_rank": 19,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        10
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        9,
+        10
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        6,
+        7,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        7,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        7,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 19,
+      "quad_rank": 13,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 24,
+      "quad_rank": 21,
+      "forced_linear": 3
+    },
+    {
+      "support": [
+        0,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        0,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        6,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 19,
+      "quad_rank": 13,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        1,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 19,
+      "quad_rank": 13,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        9,
+        11
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "poly_rank": 19,
+      "quad_rank": 13,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        2,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "poly_rank": 18,
+      "quad_rank": 12,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 24,
+      "quad_rank": 18,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "poly_rank": 21,
+      "quad_rank": 15,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "poly_rank": 27,
+      "quad_rank": 21,
+      "forced_linear": 6
+    },
+    {
+      "support": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "poly_rank": 26,
+      "quad_rank": 21,
+      "forced_linear": 5
+    }
+  ]
+}

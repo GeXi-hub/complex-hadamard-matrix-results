@@ -1,0 +1,4 @@
+basis census (0, 1, 2) 3 sizes of admissible sixth-ray sets {0: 3}
+references (0, 1, 2) prime 13 zeta 4 low evaluation rank 36 high block ranks [1560, 1560, 1560, 1560, 1560, 1560, 1560, 1560, 1560, 1560, 1560, 1560]
+raw mu6-scaled Hamming distribution [(0, 1), (4, 4), (6, 6), (7, 8), (8, 20), (9, 16), (10, 72), (11, 40), (12, 49)]
+projective Hamming distribution [(0, 1), (4, 4), (6, 3), (7, 8), (8, 8), (9, 4), (10, 8)]
