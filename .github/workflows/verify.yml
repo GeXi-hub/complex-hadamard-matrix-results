@@ -1,0 +1,23 @@
+name: Reproduce certificates
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Verify
+        run: |
+          python verification/12d-global/verify_candidates.py
+          python verification/additional/check_recovered.py
+          python verification/12d-global/verify_all_deletions.py
+          python verification/phase-rigidity/verify_exact.py
+          python verification/finite-library/verify_graph.py
+          python verification/radius6/verify_full_six_classification.py
+          g++ -O3 -std=c++17 verification/81d-local/count_cazac.cpp -o /tmp/cazac && /tmp/cazac
