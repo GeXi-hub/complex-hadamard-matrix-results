@@ -1,9 +1,11 @@
 cff-version: 1.2.0
-message: "If you use these results or verification certificates, please cite this version and its cited original sources."
-title: "Complex Hadamard Matrix Research Results"
+message: "Cite the exact Zenodo version DOI and the applicable result ID; credit the cited original sources."
+title: "Complex Hadamard Matrices and Mutually Unbiased Bases: Phase Completion, Rigidity and Classification"
 authors:
   - name: "gexi"
+    orcid: "https://orcid.org/0009-0009-3316-5622"
 version: "0.1.3"
 date-released: 2026-12-24
+doi: "10.5281/zenodo.25599387"
 repository-code: "https://github.com/GeXi-hub/complex-hadamard-matrix-results"
 type: software

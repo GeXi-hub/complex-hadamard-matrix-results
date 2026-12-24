@@ -1,5 +1,9 @@
 # Complex Hadamard Matrix Results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599387.svg)](https://doi.org/10.5281/zenodo.25599387)
+
+**Permanent archive:** [V0.1.3](https://doi.org/10.5281/zenodo.25599387) · [All versions](https://doi.org/10.5281/zenodo.25599386) · [Archived GitHub snapshot](https://github.com/GeXi-hub/complex-hadamard-matrix-results/tree/13a5cc6063575e54d78f9f7e7256c352083b9711) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+
 **v0.1.3 | Reviewed research archive**
 
 This repository catalogs research results on complex Hadamard matrices, with an emphasis on phase completion, MUBs and exact rigidity/classification. Prime-phase existence results belong in the companion [butson-hadamard-existence-survey](https://github.com/GeXi-hub/butson-hadamard-existence-survey) repository.
